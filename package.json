@@ -1,0 +1,20 @@
+{
+  "name": "directus-migration-starter",
+  "version": "0.1.0",
+  "description": "Schema-as-code starter for self-hosted Directus projects",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "bootstrap": "node seeds/00-bootstrap.mjs",
+    "seed": "node scripts/seed-all.mjs",
+    "snapshot:export": "node scripts/snapshot-export.mjs",
+    "snapshot:apply": "node scripts/snapshot-apply.mjs"
+  },
+  "dependencies": {
+    "@directus/sdk": "^19.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
